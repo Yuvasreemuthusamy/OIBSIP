@@ -17,9 +17,9 @@ This repository contains the tasks and projects I complete as part of the intern
 |---|---|---|---|
 | 1 | Retail Sales Exploratory Data Analysis | Level 1 | Completed |
 | 2 | Data Cleaning | Level 1 | Completed |
-| 3 | Customer Segmentation Analysis | Level 1 | In Progress |
-| 4 | Google Play Store Analysis | Level 2 | Upcoming |
-| 5 | House Price Prediction | Level 2 | Upcoming |
+| 3 | Customer Segmentation Analysis | Level 1 | Completed |
+| 4 | House Price Prediction | Level 2 | In Progress |
+| 5 | Google Play Store Analysis | Level 2 | Upcoming |
 
 ## Skills Gained
 
